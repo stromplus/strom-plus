@@ -1,0 +1,20 @@
+ISSUE light car contrast: Contrast failed | 9 'Edit'
+COUNT light car contrast 1
+ISSUE light car dynamicType: Dynamic Type font sizes are partially unsupported | 48 '≈ 185 km'
+ISSUE light car dynamicType: Dynamic Type font sizes are partially unsupported | 9 'Edit'
+ISSUE light car dynamicType: Dynamic Type font sizes are partially unsupported | 48 '42 %'
+COUNT light car dynamicType 3
+COUNT light car elementDetection 0
+ISSUE light car hitRegion: Hit area is too small | 1 'Battery 42 percent, target 80 percent'
+COUNT light car hitRegion 1
+COUNT light car description 0
+ISSUE light car textClipped: Text clipped | 48 'Save 17,46 kr'
+ISSUE light car textClipped: Text clipped | 48 '≈ 185 km'
+ISSUE light car textClipped: Text clipped | 48 '2 h 53 min'
+COUNT light car textClipped 3
+COUNT light car trait 0
+ISSUE dark car contrast: Contrast failed | 9 'Edit'
+COUNT dark car contrast 1
+COUNT ax3 car contrast 0
+ISSUE ax3 car textClipped: Text clipped | -
+COUNT ax3 car textClipped 1

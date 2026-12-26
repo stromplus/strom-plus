@@ -1,0 +1,190 @@
+COUNT light battery contrast 0
+ISSUE light battery dynamicType: Dynamic Type font sizes are partially unsupported | 48 '25 kWh'
+ISSUE light battery dynamicType: Dynamic Type font sizes are partially unsupported | 48 '2,5'
+ISSUE light battery dynamicType: Dynamic Type font sizes are partially unsupported | 48 '10 kWh'
+COUNT light battery dynamicType 3
+COUNT light battery elementDetection 0
+COUNT light battery hitRegion 0
+COUNT light battery description 0
+COUNT light battery textClipped 0
+COUNT light battery trait 0
+COUNT dark battery contrast 0
+COUNT ax3 battery contrast 0
+COUNT ax3 battery textClipped 0ISSUE light car contrast: Contrast failed | 9 'Edit'
+COUNT light car contrast 1
+ISSUE light car dynamicType: Dynamic Type font sizes are partially unsupported | 48 '≈ 185 km'
+ISSUE light car dynamicType: Dynamic Type font sizes are partially unsupported | 9 'Edit'
+ISSUE light car dynamicType: Dynamic Type font sizes are partially unsupported | 48 '42 %'
+COUNT light car dynamicType 3
+COUNT light car elementDetection 0
+ISSUE light car hitRegion: Hit area is too small | 1 'Battery 42 percent, target 80 percent'
+COUNT light car hitRegion 1
+COUNT light car description 0
+ISSUE light car textClipped: Text clipped | 48 'Save 17,46 kr'
+ISSUE light car textClipped: Text clipped | 48 '≈ 185 km'
+ISSUE light car textClipped: Text clipped | 48 '2 h 53 min'
+COUNT light car textClipped 3
+COUNT light car trait 0
+ISSUE dark car contrast: Contrast failed | 9 'Edit'
+COUNT dark car contrast 1
+COUNT ax3 car contrast 0
+ISSUE ax3 car textClipped: Text clipped | -
+COUNT ax3 car textClipped 1COUNT light insights contrast 0
+ISSUE light insights dynamicType: Dynamic Type font sizes are partially unsupported | 48 '53 %'
+ISSUE light insights dynamicType: Dynamic Type font sizes are unsupported | 48 'cheap'
+ISSUE light insights dynamicType: Dynamic Type font sizes are partially unsupported | 48 'even 33 %'
+COUNT light insights dynamicType 3
+COUNT light insights elementDetection 0
+COUNT light insights hitRegion 0
+COUNT light insights description 0
+COUNT light insights textClipped 0
+COUNT light insights trait 0
+COUNT dark insights contrast 0
+COUNT ax3 insights contrast 0
+COUNT ax3 insights textClipped 0COUNT light now contrast 0
+ISSUE light now dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Now'
+ISSUE light now dynamicType: Dynamic Type font sizes are unsupported | 48 '18'
+ISSUE light now dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Now 14:00–14:15'
+ISSUE light now dynamicType: Dynamic Type font sizes are unsupported | 48 'Sun'
+ISSUE light now dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Electricity 0,90 kr'
+ISSUE light now dynamicType: Dynamic Type font sizes are unsupported | 48 '1,56'
+ISSUE light now dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Cheap'
+ISSUE light now dynamicType: Dynamic Type font sizes are unsupported | 48 '12'
+ISSUE light now dynamicType: Dynamic Type font sizes are unsupported | 48 '06'
+ISSUE light now dynamicType: Dynamic Type font sizes are partially unsupported | 48 'kr/kWh'
+COUNT light now dynamicType 10
+COUNT light now elementDetection 0
+COUNT light now hitRegion 0
+COUNT light now description 0
+COUNT light now textClipped 0
+COUNT light now trait 0
+COUNT dark now contrast 0
+COUNT ax3 now contrast 0
+COUNT ax3 now textClipped 0COUNT light plan contrast 0
+ISSUE light plan dynamicType: Dynamic Type font sizes are partially unsupported | 48 '03'
+ISSUE light plan dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Sun'
+ISSUE light plan dynamicType: Dynamic Type font sizes are partially unsupported | 48 '06'
+ISSUE light plan dynamicType: Dynamic Type font sizes are partially unsupported | 48 '09'
+ISSUE light plan dynamicType: Dynamic Type font sizes are partially unsupported | 48 '21'
+ISSUE light plan dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Now'
+ISSUE light plan dynamicType: Dynamic Type font sizes are partially unsupported | 48 '18'
+ISSUE light plan dynamicType: Dynamic Type font sizes are partially unsupported | 48 '12'
+COUNT light plan dynamicType 8
+COUNT light plan elementDetection 0
+COUNT light plan hitRegion 0
+COUNT light plan description 0
+ISSUE light plan textClipped: Text clipped | 48 'Dishwasher'
+COUNT light plan textClipped 1
+COUNT light plan trait 0
+COUNT dark plan contrast 0
+COUNT ax3 plan contrast 0
+COUNT ax3 plan textClipped 0ISSUE light roof contrast: Contrast failed | 48 'Year by year'
+ISSUE light roof contrast: Contrast failed | 48 'Paid back after about 7,9 years.'
+ISSUE light roof contrast: Contrast nearly passed | 48 'Already have panels? Show where'
+COUNT light roof contrast 3
+ISSUE light roof dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Example roof (demo).'
+COUNT light roof dynamicType 1
+COUNT light roof elementDetection 0
+COUNT light roof hitRegion 0
+COUNT light roof description 0
+COUNT light roof textClipped 0
+COUNT light roof trait 0
+ISSUE dark roof contrast: Contrast failed | 48 'Year by year'
+ISSUE dark roof contrast: Contrast failed | 48 'Paid back after about 7,9 years.'
+ISSUE dark roof contrast: Contrast nearly passed | 48 'Already have panels? Show where'
+COUNT dark roof contrast 3
+ISSUE ax3 roof contrast: Contrast failed | 48 'Paid back after about 7,9 years.'
+COUNT ax3 roof contrast 1
+COUNT ax3 roof textClipped 0COUNT light settings contrast 0
+ISSUE light settings dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Price area'
+ISSUE light settings dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Supplier subscription'
+ISSUE light settings dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Supplier add-on'
+COUNT light settings dynamicType 3
+COUNT light settings elementDetection 0
+COUNT light settings hitRegion 0
+COUNT light settings description 0
+ISSUE light settings textClipped: Text clipped | 48 'Connect my own meter'
+ISSUE light settings textClipped: Text clipped | 48 'You're looking at sample data'
+ISSUE light settings textClipped: Text clipped | 48 'DK2 · East (Zealand, Bornholm)'
+COUNT light settings textClipped 3
+COUNT light settings trait 0
+COUNT dark settings contrast 0
+COUNT ax3 settings contrast 0
+ISSUE ax3 settings textClipped: Text clipped | 48 'Connect my own meter'
+ISSUE ax3 settings textClipped: Text clipped | 48 'You're looking at sample data'
+COUNT ax3 settings textClipped 2COUNT light smarthome contrast 0
+ISSUE light smarthome dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Home Assistant'
+COUNT light smarthome dynamicType 1
+COUNT light smarthome elementDetection 0
+COUNT light smarthome hitRegion 0
+COUNT light smarthome description 0
+COUNT light smarthome textClipped 0
+COUNT light smarthome trait 0
+COUNT dark smarthome contrast 0
+COUNT ax3 smarthome contrast 0
+COUNT ax3 smarthome textClipped 0COUNT light solar contrast 0
+ISSUE light solar dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Stored 24 %'
+ISSUE light solar dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Used at once 19 %'
+ISSUE light solar dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Sold 57 %'
+COUNT light solar dynamicType 3
+COUNT light solar elementDetection 0
+ISSUE light solar hitRegion: Hit area is too small | 9 'Type the price from a quote'
+COUNT light solar hitRegion 1
+COUNT light solar description 0
+COUNT light solar textClipped 0
+COUNT light solar trait 0
+COUNT dark solar contrast 0
+COUNT ax3 solar contrast 0
+COUNT ax3 solar textClipped 0COUNT light usage contrast 0
+ISSUE light usage dynamicType: Dynamic Type font sizes are partially unsupported | 48 '15,5 kWh'
+ISSUE light usage dynamicType: Dynamic Type font sizes are partially unsupported | 48 '27,69 kr'
+ISSUE light usage dynamicType: Dynamic Type font sizes are partially unsupported | 48 '17 % at cheap hours'
+ISSUE light usage dynamicType: Dynamic Type font sizes are partially unsupported | 48 '· avg. 1,79 kr/kWh'
+COUNT light usage dynamicType 4
+ISSUE light usage elementDetection: Potentially inaccessible text | -
+ISSUE light usage elementDetection: Potentially inaccessible text | -
+ISSUE light usage elementDetection: Potentially inaccessible text | -
+ISSUE light usage elementDetection: Potentially inaccessible text | -
+ISSUE light usage elementDetection: Potentially inaccessible text | -
+ISSUE light usage elementDetection: Potentially inaccessible text | -
+ISSUE light usage elementDetection: Potentially inaccessible text | -
+COUNT light usage elementDetection 7
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 24, 2026 at 11:03 PM to Dec 24, 2026'
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 12:03 AM to Dec 25, 2026'
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 1:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 2:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 3:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 4:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 5:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 5:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 6:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 7:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 8:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 8:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 9:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 10:03 AM to Dec 25, 2026'
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 11:03 AM to Dec 25, 2026'
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 11:03 AM to Dec 25, 2026'
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 12:03 PM to Dec 25, 2026'
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 1:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 1:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 2:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 3:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 3:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 4:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 5:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 6:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 7:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 8:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 8:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 9:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 10:03 PM to Dec 25, 2026'
+COUNT light usage hitRegion 30
+COUNT light usage description 0
+ISSUE light usage textClipped: Text clipped | 48 '17 % at cheap hours'
+ISSUE light usage textClipped: Text clipped | 48 '· avg. 1,79 kr/kWh'
+COUNT light usage textClipped 2
+COUNT light usage trait 0
+COUNT dark usage contrast 0
+COUNT ax3 usage contrast 0
+COUNT ax3 usage textClipped 0

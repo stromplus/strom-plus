@@ -1,0 +1,13 @@
+COUNT light insights contrast 0
+ISSUE light insights dynamicType: Dynamic Type font sizes are partially unsupported | 48 '53 %'
+ISSUE light insights dynamicType: Dynamic Type font sizes are unsupported | 48 'cheap'
+ISSUE light insights dynamicType: Dynamic Type font sizes are partially unsupported | 48 'even 33 %'
+COUNT light insights dynamicType 3
+COUNT light insights elementDetection 0
+COUNT light insights hitRegion 0
+COUNT light insights description 0
+COUNT light insights textClipped 0
+COUNT light insights trait 0
+COUNT dark insights contrast 0
+COUNT ax3 insights contrast 0
+COUNT ax3 insights textClipped 0

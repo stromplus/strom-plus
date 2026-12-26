@@ -1,0 +1,11 @@
+COUNT light smarthome contrast 0
+ISSUE light smarthome dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Home Assistant'
+COUNT light smarthome dynamicType 1
+COUNT light smarthome elementDetection 0
+COUNT light smarthome hitRegion 0
+COUNT light smarthome description 0
+COUNT light smarthome textClipped 0
+COUNT light smarthome trait 0
+COUNT dark smarthome contrast 0
+COUNT ax3 smarthome contrast 0
+COUNT ax3 smarthome textClipped 0

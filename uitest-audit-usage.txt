@@ -1,0 +1,53 @@
+COUNT light usage contrast 0
+ISSUE light usage dynamicType: Dynamic Type font sizes are partially unsupported | 48 '15,5 kWh'
+ISSUE light usage dynamicType: Dynamic Type font sizes are partially unsupported | 48 '27,69 kr'
+ISSUE light usage dynamicType: Dynamic Type font sizes are partially unsupported | 48 '17 % at cheap hours'
+ISSUE light usage dynamicType: Dynamic Type font sizes are partially unsupported | 48 '· avg. 1,79 kr/kWh'
+COUNT light usage dynamicType 4
+ISSUE light usage elementDetection: Potentially inaccessible text | -
+ISSUE light usage elementDetection: Potentially inaccessible text | -
+ISSUE light usage elementDetection: Potentially inaccessible text | -
+ISSUE light usage elementDetection: Potentially inaccessible text | -
+ISSUE light usage elementDetection: Potentially inaccessible text | -
+ISSUE light usage elementDetection: Potentially inaccessible text | -
+ISSUE light usage elementDetection: Potentially inaccessible text | -
+COUNT light usage elementDetection 7
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 24, 2026 at 11:03 PM to Dec 24, 2026'
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 12:03 AM to Dec 25, 2026'
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 1:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 2:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 3:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 4:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 5:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 5:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 6:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 7:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 8:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 8:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 9:03 AM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 10:03 AM to Dec 25, 2026'
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 11:03 AM to Dec 25, 2026'
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 11:03 AM to Dec 25, 2026'
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 12:03 PM to Dec 25, 2026'
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 1:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 1:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 2:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 3:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 3:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 4:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 5:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 6:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 7:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 8:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 8:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 9:03 PM to Dec 25, 2026 '
+ISSUE light usage hitRegion: Hit area is too small | 1 'Dec 25, 2026 at 10:03 PM to Dec 25, 2026'
+COUNT light usage hitRegion 30
+COUNT light usage description 0
+ISSUE light usage textClipped: Text clipped | 48 '17 % at cheap hours'
+ISSUE light usage textClipped: Text clipped | 48 '· avg. 1,79 kr/kWh'
+COUNT light usage textClipped 2
+COUNT light usage trait 0
+COUNT dark usage contrast 0
+COUNT ax3 usage contrast 0
+COUNT ax3 usage textClipped 0

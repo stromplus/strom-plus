@@ -1,0 +1,14 @@
+COUNT light solar contrast 0
+ISSUE light solar dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Stored 24 %'
+ISSUE light solar dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Used at once 19 %'
+ISSUE light solar dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Sold 57 %'
+COUNT light solar dynamicType 3
+COUNT light solar elementDetection 0
+ISSUE light solar hitRegion: Hit area is too small | 9 'Type the price from a quote'
+COUNT light solar hitRegion 1
+COUNT light solar description 0
+COUNT light solar textClipped 0
+COUNT light solar trait 0
+COUNT dark solar contrast 0
+COUNT ax3 solar contrast 0
+COUNT ax3 solar textClipped 0

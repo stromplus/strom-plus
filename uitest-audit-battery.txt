@@ -1,0 +1,13 @@
+COUNT light battery contrast 0
+ISSUE light battery dynamicType: Dynamic Type font sizes are partially unsupported | 48 '25 kWh'
+ISSUE light battery dynamicType: Dynamic Type font sizes are partially unsupported | 48 '2,5'
+ISSUE light battery dynamicType: Dynamic Type font sizes are partially unsupported | 48 '10 kWh'
+COUNT light battery dynamicType 3
+COUNT light battery elementDetection 0
+COUNT light battery hitRegion 0
+COUNT light battery description 0
+COUNT light battery textClipped 0
+COUNT light battery trait 0
+COUNT dark battery contrast 0
+COUNT ax3 battery contrast 0
+COUNT ax3 battery textClipped 0

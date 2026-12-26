@@ -1,0 +1,19 @@
+COUNT light plan contrast 0
+ISSUE light plan dynamicType: Dynamic Type font sizes are partially unsupported | 48 '03'
+ISSUE light plan dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Sun'
+ISSUE light plan dynamicType: Dynamic Type font sizes are partially unsupported | 48 '06'
+ISSUE light plan dynamicType: Dynamic Type font sizes are partially unsupported | 48 '09'
+ISSUE light plan dynamicType: Dynamic Type font sizes are partially unsupported | 48 '21'
+ISSUE light plan dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Now'
+ISSUE light plan dynamicType: Dynamic Type font sizes are partially unsupported | 48 '18'
+ISSUE light plan dynamicType: Dynamic Type font sizes are partially unsupported | 48 '12'
+COUNT light plan dynamicType 8
+COUNT light plan elementDetection 0
+COUNT light plan hitRegion 0
+COUNT light plan description 0
+ISSUE light plan textClipped: Text clipped | 48 'Dishwasher'
+COUNT light plan textClipped 1
+COUNT light plan trait 0
+COUNT dark plan contrast 0
+COUNT ax3 plan contrast 0
+COUNT ax3 plan textClipped 0

@@ -1,0 +1,18 @@
+ISSUE light roof contrast: Contrast failed | 48 'Year by year'
+ISSUE light roof contrast: Contrast failed | 48 'Paid back after about 7,9 years.'
+ISSUE light roof contrast: Contrast nearly passed | 48 'Already have panels? Show where'
+COUNT light roof contrast 3
+ISSUE light roof dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Example roof (demo).'
+COUNT light roof dynamicType 1
+COUNT light roof elementDetection 0
+COUNT light roof hitRegion 0
+COUNT light roof description 0
+COUNT light roof textClipped 0
+COUNT light roof trait 0
+ISSUE dark roof contrast: Contrast failed | 48 'Year by year'
+ISSUE dark roof contrast: Contrast failed | 48 'Paid back after about 7,9 years.'
+ISSUE dark roof contrast: Contrast nearly passed | 48 'Already have panels? Show where'
+COUNT dark roof contrast 3
+ISSUE ax3 roof contrast: Contrast failed | 48 'Paid back after about 7,9 years.'
+COUNT ax3 roof contrast 1
+COUNT ax3 roof textClipped 0

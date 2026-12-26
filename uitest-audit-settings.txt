@@ -1,0 +1,18 @@
+COUNT light settings contrast 0
+ISSUE light settings dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Price area'
+ISSUE light settings dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Supplier subscription'
+ISSUE light settings dynamicType: Dynamic Type font sizes are partially unsupported | 48 'Supplier add-on'
+COUNT light settings dynamicType 3
+COUNT light settings elementDetection 0
+COUNT light settings hitRegion 0
+COUNT light settings description 0
+ISSUE light settings textClipped: Text clipped | 48 'Connect my own meter'
+ISSUE light settings textClipped: Text clipped | 48 'You're looking at sample data'
+ISSUE light settings textClipped: Text clipped | 48 'DK2 · East (Zealand, Bornholm)'
+COUNT light settings textClipped 3
+COUNT light settings trait 0
+COUNT dark settings contrast 0
+COUNT ax3 settings contrast 0
+ISSUE ax3 settings textClipped: Text clipped | 48 'Connect my own meter'
+ISSUE ax3 settings textClipped: Text clipped | 48 'You're looking at sample data'
+COUNT ax3 settings textClipped 2
