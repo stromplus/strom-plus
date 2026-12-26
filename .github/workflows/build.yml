@@ -29,6 +29,12 @@ jobs:
           /tmp/smarthome-check > /tmp/smarthome-out.txt
           diff tools/smarthome-check/golden.txt /tmp/smarthome-out.txt | head -20 | sed 's/^/::error::golden /'
           diff -q tools/smarthome-check/golden.txt /tmp/smarthome-out.txt
+      - name: Slow charges and faster-charger savings match the Android app
+        run: |
+          swiftc -parse-as-library Shared/Pricing.swift StromPlus/Core/ChargerUpgrade.swift tools/charger-check/Check.swift -o /tmp/charger-check 2>&1 | tee check.log
+          /tmp/charger-check > /tmp/charger-out.txt
+          diff tools/charger-check/golden.txt /tmp/charger-out.txt | head -20 | sed 's/^/::error::charger golden /'
+          diff -q tools/charger-check/golden.txt /tmp/charger-out.txt
       - name: Install XcodeGen
         run: brew install xcodegen
       - name: Generate project

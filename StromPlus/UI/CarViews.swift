@@ -159,6 +159,7 @@ struct CarDetailView: View {
                     batteryCard(car)
                     TimelineView(.everyMinute) { context in planCard(car, now: context.date) }
                     costCard(car).id("cost")
+                    if let s = stats, let up = Analysis.upgrade(store, car: car, stats: s) { fasterChargerCard(up, stats: s) }
                     sessionsCard(car).id("sessions")
                     specsCard(car)
                 }
@@ -505,6 +506,47 @@ struct CarDetailView: View {
         }
     }
 
+    // MARK: Faster charger
+
+    /// What the same charges would have cost with an 11 or 22 kW charger, for a car on a slower one.
+    private func fasterChargerCard(_ up: ChargerUpgrade, stats s: CarStats) -> some View {
+        Card {
+            CardTitle(title: "A faster charger", symbol: "ev.charger.fill", info: Explain.fasterCharger)
+            let minutes = s.sessions.reduce(0) { $0 + $1.minutes } / max(1, s.sessions.count)
+            Text("You charge at \(kw(up.nowKW)), so a charge takes about \(Format.duration(minutes: minutes)) and pays the dear hours too.")
+                .font(.subheadline)
+                .foregroundStyle(Color.muted)
+            ForEach(up.options, id: \.self) { o in
+                HStack(alignment: .firstTextBaseline, spacing: 12) {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("\(kw(o.kW)) charger").font(.headline)
+                        if o.limited {
+                            Text("Your car takes at most \(kw(o.effectiveKW))").font(.caption).foregroundStyle(Color.muted)
+                        } else if up.carLimitKW == nil && o.kW > 11 {
+                            Text("If your car takes \(kw(o.kW))").font(.caption).foregroundStyle(Color.muted)
+                        }
+                    }
+                    Spacer()
+                    Text("≈ \(Format.krWhole(up.perYear(o))) less a year")
+                        .font(.headline.monospacedDigit())
+                        .foregroundStyle(Theme.saving.ink)
+                        .multilineTextAlignment(.trailing)
+                }
+            }
+            if let limit = up.carLimitKW, limit < 22, !up.options.contains(where: { $0.kW > 11 }) {
+                Text("A 22 kW charger saves no more: your car takes at most \(kw(limit)).")
+                    .font(.caption)
+                    .foregroundStyle(Color.muted)
+            }
+            Text("From your \(up.charges) charges in \(up.days) days, each put in the cheapest 15-minute slots of the hours it charged. Charging losses and the charger's price are not counted.")
+                .font(.caption)
+                .foregroundStyle(Color.muted)
+        }
+    }
+
+    /// A charger size as people say it: 11 kW, 7,4 kW.
+    private func kw(_ v: Double) -> String { Format.number(v, digits: v.rounded() == v ? 0 : 1) + "\u{00A0}kW" }
+
     // MARK: Sessions
 
     @ViewBuilder private func sessionsCard(_ car: Car) -> some View {
@@ -664,7 +706,10 @@ struct CarEditor: View {
                 } header: { Group {
                     Text("Figures")
                 }.foregroundStyle(Color.muted) } footer: { Group {
-                    Text("Filled in with typical figures for the model. \"Charges at\" is the lower of what the car and your home charger can do (11 kW for most cars on a three-phase charger). About 10 % is lost as heat while charging.")
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text("Filled in with typical figures for the model. \"Charges at\" is the lower of what the car and your home charger can do (11 kW for most cars on a three-phase charger). About 10 % is lost as heat while charging.")
+                        Text("Charging from a normal socket? Set 1.4–2.3 kW, and Strøm+ looks for long, steady charges in your meter data instead.")
+                    }
                 }.foregroundStyle(Color.muted) }
                 if car != nil {
                     Section {

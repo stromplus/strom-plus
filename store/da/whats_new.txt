@@ -1,3 +1,3 @@
-Hjælp og kontakt ligger nu på stromplus.dk/support. Selve appen er den samme som 1.3.1.
+Lader du bilen fra en almindelig stikkontakt? Sæt bilens ladeeffekt til 1,4–2,3 kW, så finder Strøm+ dine lange, langsomme opladninger i måledataene.
 
-Stadig nyt fra 1.3.1: en Tesla, der er lidt om at vågne, får nu også sin ladeplan, og det koster mindre på din Tesla-udviklerkonto at vække den.
+Bilsiden viser så, hvad en 11 eller 22 kW hjemmelader ville spare dig om året, med hver opladning flyttet til de billigste kvarterer.

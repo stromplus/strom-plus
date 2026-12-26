@@ -4,6 +4,9 @@ import Charts
 /// How well your usage is timed, what it costs you, and exactly what to change.
 struct InsightsView: View {
     @EnvironmentObject private var store: DataStore
+    @EnvironmentObject private var garage: Garage
+    /// A car on a slow charger: its long, steady charges count as car charging.
+    private var slowKW: Double? { garage.cars.map(\.chargeKW).filter { $0 < SlowCharges.slowKW }.min() }
     @State private var days = 30
     @State private var insights: Insights?
     @State private var showAllLoads = false
@@ -54,7 +57,7 @@ struct InsightsView: View {
                 if page == "solar" { SolarView() } else { BatteryView() }
             }
             .refreshable { await store.sync(force: true) }
-            .task(id: "\(days)-\(store.revision)") { insights = Analysis.insights(store, days: days) }
+            .task(id: "\(days)-\(store.revision)-\(slowKW ?? 0)") { insights = Analysis.insights(store, days: days, slowChargeKW: slowKW) }
         }
     }
 
