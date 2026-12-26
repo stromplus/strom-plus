@@ -130,6 +130,8 @@ struct ChargerUpgrade {
             let eff = min(kW, carLimitKW ?? kW)
             return Option(kW: kW, effectiveKW: eff, cost: sessions.reduce(0) { $0 + (cheapest(price: price, $1, kW: eff) ?? $1.cost) })
         }.filter { $0.effectiveKW > nowKW + 0.5 }
+        // 22 kW on an 11 kW car is the 11 kW answer.
+        .reduce(into: [Option]()) { kept, o in if !kept.contains(where: { $0.effectiveKW == o.effectiveKW }) { kept.append(o) } }
         guard !options.isEmpty else { return nil }
         return ChargerUpgrade(nowKW: nowKW, carLimitKW: carLimitKW, charges: sessions.count, days: days, cost: cost, options: options)
     }
