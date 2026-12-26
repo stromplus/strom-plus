@@ -513,17 +513,17 @@ struct CarDetailView: View {
         Card {
             CardTitle(title: "A faster charger", symbol: "ev.charger.fill", info: Explain.fasterCharger)
             let minutes = s.sessions.reduce(0) { $0 + $1.minutes } / max(1, s.sessions.count)
-            Text("You charge at \(Format.kW(up.nowKW)), so a charge takes about \(Format.duration(minutes: minutes)) and pays the dear hours too.")
+            Text("You charge at \(kw(up.nowKW)), so a charge takes about \(Format.duration(minutes: minutes)) and pays the dear hours too.")
                 .font(.subheadline)
                 .foregroundStyle(Color.muted)
             ForEach(up.options, id: \.self) { o in
                 HStack(alignment: .firstTextBaseline, spacing: 12) {
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("\(Format.kW(o.kW)) charger").font(.headline)
+                        Text("\(kw(o.kW)) charger").font(.headline)
                         if o.limited {
-                            Text("Your car takes at most \(Format.kW(o.effectiveKW))").font(.caption).foregroundStyle(Color.muted)
+                            Text("Your car takes at most \(kw(o.effectiveKW))").font(.caption).foregroundStyle(Color.muted)
                         } else if up.carLimitKW == nil && o.kW > 11 {
-                            Text("If your car takes \(Format.kW(o.kW))").font(.caption).foregroundStyle(Color.muted)
+                            Text("If your car takes \(kw(o.kW))").font(.caption).foregroundStyle(Color.muted)
                         }
                     }
                     Spacer()
@@ -534,7 +534,7 @@ struct CarDetailView: View {
                 }
             }
             if let limit = up.carLimitKW, limit < 22, !up.options.contains(where: { $0.kW > 11 }) {
-                Text("A 22 kW charger saves no more: your car takes at most \(Format.kW(limit)).")
+                Text("A 22 kW charger saves no more: your car takes at most \(kw(limit)).")
                     .font(.caption)
                     .foregroundStyle(Color.muted)
             }
@@ -543,6 +543,9 @@ struct CarDetailView: View {
                 .foregroundStyle(Color.muted)
         }
     }
+
+    /// A charger size as people say it: 11 kW, 7,4 kW.
+    private func kw(_ v: Double) -> String { Format.number(v, digits: v.rounded() == v ? 0 : 1) + "\u{00A0}kW" }
 
     // MARK: Sessions
 
