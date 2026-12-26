@@ -9857,6 +9857,116 @@
           }
         }
       }
+    },
+    "%@ charger": {
+      "extractionState": "manual",
+      "localizations": {
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@-lader"
+          }
+        }
+      }
+    },
+    "A 22 kW charger saves no more: your car takes at most %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En 22 kW-lader sparer ikke mere: din bil tager højst %@."
+          }
+        }
+      }
+    },
+    "A faster charger": {
+      "extractionState": "manual",
+      "localizations": {
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En hurtigere lader"
+          }
+        }
+      }
+    },
+    "A slow charger, like a normal socket at 1.4–2.3 kW, needs most of the night for a charge, so it pays the dear evening hours too. An 11 kW charger takes in the same kWh in a few hours, and those can be the cheapest ones.\n\nStrøm+ takes each charge from your meter data and works out what the same kWh would have cost in the cheapest 15-minute slots of the hours your car was charging. The real saving can be bigger, as the car is often plugged in longer.\n\nNot counted: the price of the charger and its installation, and charging losses. Most cars take at most 11 kW from a home charger, and 22 kW needs a 3 × 32 A supply.": {
+      "extractionState": "manual",
+      "localizations": {
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En langsom lader, som en almindelig stikkontakt med 1,4–2,3 kW, skal bruge det meste af natten til en opladning, så den betaler også de dyre aftentimer. En 11 kW-lader tager de samme kWh på få timer, og det kan være de billigste.\n\nStrøm+ tager hver opladning fra dine måledata og regner ud, hvad de samme kWh ville have kostet i de billigste kvarterer af de timer, bilen ladede. Den reelle besparelse kan være større, da bilen ofte er sat til længere.\n\nIkke regnet med: prisen på laderen og installationen samt ladetab. De fleste biler tager højst 11 kW fra en hjemmelader, og 22 kW kræver en forsyning på 3 × 32 A."
+          }
+        }
+      }
+    },
+    "Charging from a normal socket? Set 1.4–2.3 kW, and Strøm+ looks for long, steady charges in your meter data instead.": {
+      "extractionState": "manual",
+      "localizations": {
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lader du fra en almindelig stikkontakt? Sæt 1,4–2,3 kW, så leder Strøm+ efter lange, jævne opladninger i dine måledata."
+          }
+        }
+      }
+    },
+    "From your %lld charges in %lld days, each put in the cheapest 15-minute slots of the hours it charged. Charging losses and the charger's price are not counted.": {
+      "extractionState": "manual",
+      "localizations": {
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ud fra dine %lld opladninger på %lld dage, hver lagt i de billigste kvarterer af de timer, den ladede. Ladetab og laderens pris er ikke regnet med."
+          }
+        }
+      }
+    },
+    "If your car takes %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hvis din bil kan tage %@"
+          }
+        }
+      }
+    },
+    "You charge at %@, so a charge takes about %@ and pays the dear hours too.": {
+      "extractionState": "manual",
+      "localizations": {
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du lader med %@, så en opladning tager omkring %@ og betaler også de dyre timer."
+          }
+        }
+      }
+    },
+    "Your car takes at most %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Din bil tager højst %@"
+          }
+        }
+      }
+    },
+    "≈ %@ less a year": {
+      "extractionState": "manual",
+      "localizations": {
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "≈ %@ mindre om året"
+          }
+        }
+      }
     }
   }
 }

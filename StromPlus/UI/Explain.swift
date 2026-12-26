@@ -126,6 +126,17 @@ enum Explain {
     The petrol comparison uses the price and litres per 100 km in Settings → Cars.
     """)
 
+    static let fasterCharger = String(localized: """
+    A slow charger, like a normal socket at 1.4–2.3 kW, needs most of the night for a charge, so it pays the dear evening hours too. \
+    An 11 kW charger takes in the same kWh in a few hours, and those can be the cheapest ones.
+
+    Strøm+ takes each charge from your meter data and works out what the same kWh would have cost in the cheapest \
+    15-minute slots of the hours your car was charging. The real saving can be bigger, as the car is often plugged in longer.
+
+    Not counted: the price of the charger and its installation, and charging losses. \
+    Most cars take at most 11 kW from a home charger, and 22 kW needs a 3 × 32 A supply.
+    """)
+
     static let carSessions = String(localized: """
     Each line is one charge at home: when it ran, how much energy it took from the wall, the average price you paid and what it cost.
 

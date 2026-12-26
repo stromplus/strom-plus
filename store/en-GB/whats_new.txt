@@ -1,3 +1,3 @@
-Help and contact now live at stromplus.dk/support. The app itself is the same as 1.3.1.
+Charge your car from a normal socket? Set its charging power to 1.4–2.3 kW, and Strøm+ finds your long, slow charges in the meter data.
 
-Still new from 1.3.1: a Tesla that takes a while to wake up gets its charge plan too, and waking it costs less on your Tesla developer account.
+The car page then shows what an 11 or 22 kW home charger would save you a year, with each charge moved to its cheapest 15 minutes.

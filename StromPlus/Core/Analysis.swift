@@ -221,13 +221,15 @@ struct LoadEvent: Identifiable, Hashable {
     /// Where the run's kWh fell (by the day's price levels), as it ran and at the best start.
     var split = LevelSplit()
     var bestSplit = LevelSplit()
+    /// Part of a slow charger's charge (found by its own shape).
+    var charge = false
     var id: Slot { start }
     var length: Int { end - start }
     var paidPrice: Double { kWh > 0 ? cost / kWh : 0 }
 
     /// A guess from size, power and time of day. Cooking happens when you eat, so it is never counted as movable.
     var kind: Kind {
-        if peakKW >= 6 && kWh >= 5 { return .car }
+        if charge || (peakKW >= 6 && kWh >= 5) { return .car }
         let hour = Time.hourOfDay(start)
         if (16...18).contains(hour) && length <= 8 { return .cooking }
         return .appliance
@@ -405,8 +407,9 @@ struct Insights {
 }
 
 extension Analysis {
-    /// How you used power over the `days` days ending with the newest usage data.
-    static func insights(_ store: DataStore, days: Int) -> Insights {
+    /// How you used power over the `days` days ending with the newest usage data. `slowChargeKW`: a car on a slow
+    /// charger, whose long steady charges count as car charging.
+    static func insights(_ store: DataStore, days: Int, slowChargeKW: Double? = nil) -> Insights {
         let end = store.latestUsageDay.map { Time.addDays(1, to: $0) } ?? Time.startOfDay(.now)
         let start = Time.addDays(-days, to: end)
         var ins = Insights(from: start, to: end, days: 0)
@@ -458,6 +461,12 @@ extension Analysis {
             ins.events += events(store, slots: slots, use: use, base: base)
         }
 
+        if let slowChargeKW {
+            let slow = SlowCharges.find(usage: { store.usage[$0] }, price: { store.price($0) }, from: start, to: end, kW: slowChargeKW)
+            for k in ins.events.indices where slow.contains(where: { $0.start < ins.events[k].end && ins.events[k].start < $0.end }) {
+                ins.events[k].charge = true
+            }
+        }
         ins.days = dayCount
         ins.summary = total
         ins.summary.days = dayCount

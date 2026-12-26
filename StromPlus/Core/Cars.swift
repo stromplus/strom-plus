@@ -207,6 +207,8 @@ struct CarStats {
     var cost = 0.0
     var bestCost = 0.0
     var km = 0.0
+    /// Days with meter data in the period.
+    var days = 0
     var price: Double? { kWh > 0 ? cost / kWh : nil }
     var per100km: Double? { km > 0 ? cost / km * 100 : nil }
     var saving: Double { max(0, cost - bestCost) }
@@ -214,7 +216,8 @@ struct CarStats {
 
 extension Analysis {
     /// Home charges in the meter data between two dates. Charges across midnight are joined.
-    static func chargeSessions(_ store: DataStore, from: Date, to: Date) -> [ChargeSession] {
+    /// With `slowKW` (a car on a slow charger), long steady charges of about that power are found too.
+    static func chargeSessions(_ store: DataStore, from: Date, to: Date, slowKW: Double? = nil) -> [ChargeSession] {
         var out: [ChargeSession] = []
         var day = Time.startOfDay(from)
         while day < to {
@@ -239,7 +242,9 @@ extension Analysis {
                 }
             }
         }
-        return out
+        guard let slowKW else { return out }
+        let slow = SlowCharges.find(usage: { store.usage[$0] }, price: { store.price($0) }, from: from, to: to, kW: slowKW)
+        return (slow + out.filter { f in !slow.contains { $0.start < f.end && f.start < $0.end } }).sorted { $0.start < $1.start }
     }
 
     /// `exact` are charges a charger recorded (evcc); they replace what the meter shows at the same time.
@@ -250,7 +255,8 @@ extension Analysis {
         let start = Time.addDays(-days, to: end)
         let inRange = exact.filter { $0.start >= Time.slot(start) && $0.start < Time.slot(end) }
         var s = CarStats()
-        s.sessions = EvccCharges.merge(chargeSessions(store, from: start, to: meterEnd), inRange)
+        let slowKW = car.chargeKW < SlowCharges.slowKW ? car.chargeKW : nil
+        s.sessions = EvccCharges.merge(chargeSessions(store, from: start, to: meterEnd, slowKW: slowKW), inRange)
             .filter { garage.car(for: $0)?.id == car.id }
         for x in s.sessions {
             s.kWh += x.kWh
@@ -258,6 +264,14 @@ extension Analysis {
             s.bestCost += x.bestCost
         }
         s.km = car.km(fromGridKWh: s.kWh)
+        s.days = SlowCharges.meterDays(usage: { store.usage[$0] }, from: start, to: meterEnd)
         return s
+    }
+
+    /// What the car's charges in `stats` would have cost with an 11 or 22 kW charger, if it charges slower now.
+    static func upgrade(_ store: DataStore, car: Car, stats: CarStats) -> ChargerUpgrade? {
+        let limit = EVModel.catalog.first { $0.make == car.make && $0.model == car.model }?.acKW
+        return ChargerUpgrade.of(price: { store.price($0) }, nowKW: car.chargeKW, carLimitKW: limit,
+                                 sessions: stats.sessions, cost: stats.cost, days: stats.days)
     }
 }
