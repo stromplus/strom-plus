@@ -20,7 +20,7 @@ enum SlowCharges {
         let n = slots.count
         let q = kW / 4   // kWh in a quarter at full power
         let on = 0.6 * q
-        let edge = 0.25 * q
+        let edge = 0.4 * q
         var out: [ChargeSession] = []
         var i = 0
         while i < n {
